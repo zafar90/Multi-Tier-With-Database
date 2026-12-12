@@ -23,7 +23,7 @@ pipeline {
                 -Dsonar.projectKey=zafar90_Multi-Tier-With-Database \
                 -Dsonar.organization=zafar90-github \
                 -Dsonar.host.url=https://sonarcloud.io \
-                -Dsonar.token=07a198292600d1cd04f56eafcaf72d65938d5f92
+                -Dsonar.token=6226740c2c70308b9ec486c4026aeae0d58f4931
                 """
             }
         }
