@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout Code') {
             steps {
                 // Checkout code from GitHub repository
-                git clone -b develop 'https://github.com/zafar90/Multi-Tier-With-Database.git'
+                git 'https://github.com/zafar90/Multi-Tier-With-Database.git'
             }
         }
         
