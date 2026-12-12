@@ -1,6 +1,6 @@
 ---
 - hosts: localhost
-  become_user: ubuntu
+  become_user: true
 
   tasks:
 
